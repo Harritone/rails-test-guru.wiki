@@ -1,1 +1,1 @@
-[ERD](https://github.com/Harritone/rails-test-guru/blob/model-associations/ERD.png)
+[ERD](https://github.com/Harritone/rails-test-guru/blob/model-associations/test-guru.png)
